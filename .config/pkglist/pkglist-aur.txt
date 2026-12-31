@@ -1,2 +1,4 @@
+furmark
 minecraft-launcher
+r2modman-bin
 whatsapp-linux-desktop

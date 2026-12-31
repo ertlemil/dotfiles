@@ -82,6 +82,7 @@ foomatic-db-nonfree-ppds
 foomatic-db-ppds
 freecad
 fsarchiver
+furmark
 fwupd
 gamescope
 gcc
@@ -122,6 +123,7 @@ konsole
 kscreen
 kwallet-pam
 kwalletmanager
+lact
 less
 lib32-nvidia-utils
 lib32-opencl-nvidia
@@ -198,11 +200,14 @@ python-defusedxml
 python-packaging
 python-pyqt5
 python-reportlab
+qbittorrent
+r2modman-bin
 rebuild-detector
 reflector
 ripgrep
 rsync
 s-nail
+s-tui
 sg3_utils
 shelly
 smartmontools
@@ -210,6 +215,7 @@ snapper
 sof-firmware
 spectacle
 steam
+stress-ng
 sudo
 sysfsutils
 system-config-printer
